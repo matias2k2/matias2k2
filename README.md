@@ -1,7 +1,5 @@
 <!-- Banner animado -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Matias%20Gonçalves&fontSize=55&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Java%20%26%20TypeScript%20lover&descAlignY=60" width="100%" />
-</div>
+
 
 <!-- Texto a escrever sozinho -->
 <div align="center">

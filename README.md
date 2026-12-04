@@ -1,72 +1,27 @@
-<!-- Banner animado -->
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="230" viewBox="0 0 320 230">
+  <rect x="40" y="10" width="240" height="210" rx="10" fill="#0d1117" stroke="#36BCF7" stroke-width="3"/>
 
+  <!-- Servidor 1 -->
+  <rect x="55" y="25" width="210" height="45" rx="6" fill="#161b22" stroke="#30363d"/>
+  <circle cx="75" cy="47" r="5" fill="#3fb950"><animate attributeName="opacity" values="1;0.15;1" dur="1.2s" repeatCount="indefinite"/></circle>
+  <circle cx="92" cy="47" r="5" fill="#f0883e"><animate attributeName="opacity" values="0.15;1;0.15" dur="0.9s" repeatCount="indefinite"/></circle>
+  <rect x="120" y="40" width="130" height="14" rx="3" fill="#0d1117"/>
+  <rect x="124" y="43" width="40" height="8" rx="2" fill="#36BCF7"><animate attributeName="width" values="20;120;60;100;20" dur="3s" repeatCount="indefinite"/></rect>
 
-<!-- Texto a escrever sozinho -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Olá%2C+bem-vindo+ao+meu+perfil!+👋;Transformo+café+em+código+☕;Spring+Boot+%2B+Angular+%2B+Node.js+🚀" alt="Typing SVG" />
-</div>
+  <!-- Servidor 2 -->
+  <rect x="55" y="82" width="210" height="45" rx="6" fill="#161b22" stroke="#30363d"/>
+  <circle cx="75" cy="104" r="5" fill="#3fb950"><animate attributeName="opacity" values="1;0.2;1" dur="0.7s" repeatCount="indefinite"/></circle>
+  <circle cx="92" cy="104" r="5" fill="#36BCF7"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.5s" repeatCount="indefinite"/></circle>
+  <rect x="120" y="97" width="130" height="14" rx="3" fill="#0d1117"/>
+  <rect x="124" y="100" width="80" height="8" rx="2" fill="#a371f7"><animate attributeName="width" values="90;30;110;50;90" dur="2.4s" repeatCount="indefinite"/></rect>
 
-<!-- GIF de alguém a programar: troca pelo teu GIF preferido -->
-<div align="center">
-  <img src="assets/coding.gif" width="450" alt="coding" />
-</div>
+  <!-- Servidor 3 -->
+  <rect x="55" y="139" width="210" height="45" rx="6" fill="#161b22" stroke="#30363d"/>
+  <circle cx="75" cy="161" r="5" fill="#f85149"><animate attributeName="opacity" values="1;0;1" dur="0.5s" repeatCount="indefinite"/></circle>
+  <circle cx="92" cy="161" r="5" fill="#3fb950"><animate attributeName="opacity" values="1;0.3;1" dur="1.1s" repeatCount="indefinite"/></circle>
+  <rect x="120" y="154" width="130" height="14" rx="3" fill="#0d1117"/>
+  <rect x="124" y="157" width="100" height="8" rx="2" fill="#3fb950"><animate attributeName="width" values="40;120;70;20;40" dur="2.8s" repeatCount="indefinite"/></rect>
 
----
-
-## 🛠️ Tech stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,ts,js,nodejs,express,angular,php,python,html,css,git,github,linux&perline=7" />
-</div>
-
----
-
-## ⏱️ This week, my keyboard was on fire 🔥
-
-<!--START_SECTION:waka-->
-
-```txt
-Java          7 hrs 17 mins   ███████████████░░░░░░░░░░   60.16 %
-TypeScript    3 hrs 17 mins   █████████████░░░░░░░░░░░░   50.16 %
-JavaScript    3 hrs 56 mins   ████████░░░░░░░░░░░░░░░░░   32.54 %
-Spring Boot   3 hrs 56 mins   ████████░░░░░░░░░░░░░░░░░   32.54 %
-JSON          22 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.14 %
-CSS           12 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.73 %
-Image (svg)   9 mins          ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.25 %
-```
-
-<!--END_SECTION:waka-->
-
-☕ *Java e eu temos uma relação séria, TypeScript é o crush e o CSS só passou para dizer olá.*
-
-💛 Se gostas do que faço, paga-me um café ou um chá! 🥺👉👈
-
----
-
-## 🧠 Todoist: o meu lado produtivo (às vezes)
-
-<!-- TODO-IST:START -->
-🏆  8,004 Karma Points           
-🌸  Completed 0 tasks today           
-✅  Completed 673 tasks so far           
-⏳  Longest streak is 10 days
-<!-- TODO-IST:END -->
-
-🏅 *673 tarefas riscadas e a contar! Hoje ainda estou a aquecer os motores.* 🚀
-
----
-
-## 📈 GitHub stats
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SEU_USER&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USER&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=SEU_USER&theme=tokyonight&hide_border=true" />
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
-</div>
+  <!-- Texto -->
+  <text x="160" y="205" text-anchor="middle" font-family="monospace" font-size="12" fill="#36BCF7">$ server status: online ✔</text>
+</svg>

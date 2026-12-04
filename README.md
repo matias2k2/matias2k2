@@ -63,16 +63,6 @@ perfil:
 
 ---
 
-## ⭐ Projetos em destaque
-
-<div align="center">
-  <a href="https://github.com/matias2k2/AnunciosLocVersaoWeb">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=matias2k2&repo=AnunciosLocVersaoWeb&theme=github_dark&hide_border=true&bg_color=0d1117" />
-  </a>
-  <a href="https://github.com/matias2k2/24Bot">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=matias2k2&repo=24Bot&theme=github_dark&hide_border=true&bg_color=0d1117" />
-  </a>
-</div>
 
 <br/>
 

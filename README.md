@@ -97,12 +97,6 @@ perfil:
 ---
 
 ## 📊 Estatísticas do GitHub
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=matias2k2&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matias2k2&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" />
-</div>
-
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=matias2k2&theme=github-dark-blue&hide_border=true&background=0d1117" />
 </div>

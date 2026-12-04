@@ -59,18 +59,39 @@ perfil:
 
 ---
 
-## Projetos em destaque
+## ⭐ Projetos em destaque
 
-| Projeto | Descrição | Tecnologias |
-| :-- | :-- | :-- |
-| **[Kutandisa](https://github.com/SEU_USER/REPO_KUTANDISA)** | Aplicação web de turismo em Angola, com API própria e interface dedicada | ![Java](https://img.shields.io/badge/-Spring_Boot-6DB33F?logo=springboot&logoColor=white&style=flat-square) ![Angular](https://img.shields.io/badge/-Angular-DD0031?logo=angular&logoColor=white&style=flat-square) |
-| **[ConcertFlow](https://github.com/SEU_USER/REPO_CONCERTFLOW)** | Plataforma de streaming multimédia com versão web e desktop | ![Node](https://img.shields.io/badge/-Node.js-339933?logo=nodedotjs&logoColor=white&style=flat-square) ![Next](https://img.shields.io/badge/-Next.js-000000?logo=nextdotjs&logoColor=white&style=flat-square) ![Electron](https://img.shields.io/badge/-Electron-47848F?logo=electron&logoColor=white&style=flat-square) |
-| **[Biblioteca Digital](https://github.com/SEU_USER/REPO_BIBLIOTECA)** | Sistema de gestão de biblioteca com arquitetura MVC | ![PHP](https://img.shields.io/badge/-PHP-777BB4?logo=php&logoColor=white&style=flat-square) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white&style=flat-square) |
-| **[Deteção de fraude (TCC)](https://github.com/SEU_USER/REPO_TCC)** | Modelos de Machine Learning para identificar fraude em pagamentos digitais | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) |
+<div align="center">
+  <a href="https://github.com/matias2k2/AnunciosLocVersaoWeb">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=matias2k2&repo=AnunciosLocVersaoWeb&theme=github_dark&hide_border=true&bg_color=0d1117" />
+  </a>
+  <a href="https://github.com/matias2k2/24Bot">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=matias2k2&repo=24Bot&theme=github_dark&hide_border=true&bg_color=0d1117" />
+  </a>
+</div>
+
+<br/>
+
+### 📍 AnunciosLocVersaoWeb
+
+Aplicação web (PWA) de **anúncios baseados em localização**, com entrega **centralizada** (servidor) e **descentralizada** (WebRTC peer-to-peer). Projeto de Aplicações Móveis, ISPTEC 2025-26.
+
+![Java](https://img.shields.io/badge/-Java-ED8B00?logo=openjdk&logoColor=white&style=flat-square)
+![Spring Boot](https://img.shields.io/badge/-Spring_Boot-6DB33F?logo=springboot&logoColor=white&style=flat-square)
+![PWA](https://img.shields.io/badge/-PWA-5A0FC8?logo=pwa&logoColor=white&style=flat-square)
+![WebRTC](https://img.shields.io/badge/-WebRTC-333333?logo=webrtc&logoColor=white&style=flat-square)
+
+### 🤖 24Bot
+
+Bot em **Python com Playwright** que automatiza tarefas e **controla o site de forma autónoma**: faz **login**, navega pelas páginas e executa **pesquisas completas**, sem intervenção manual.
+
+![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square)
+![Playwright](https://img.shields.io/badge/-Playwright-2EAD33?logo=playwright&logoColor=white&style=flat-square)
+![Automação](https://img.shields.io/badge/-Automação_Web-36BCF7?style=flat-square)
 
 ---
 
-## Atividade de programação
+## ⏱️ Atividade de programação
 
 <!--START_SECTION:waka-->
 

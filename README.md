@@ -14,10 +14,11 @@ $ cat about.json
   "location": "Luanda, Angola 🇦🇴",
   "currently": "Spring Boot, Angular & Machine Learning",
   "fuel": ["☕", "🎧", "💻"],
-  "fun_fact": "Se compila à primeira, desconfio."
+  "fun_fact": "Se compila à primeira, desconfio.",
+  "debug_mode": "ON 24/7",
+  "superpower": "Transformar café em código (e bugs em aprendizagem)"
 }
 ```
-
 ---
 
 ## 🛠️ Tech stack

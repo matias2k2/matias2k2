@@ -76,22 +76,30 @@ perfil:
 
 <br/>
 
+## ⭐ Projetos em destaque
+
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>📍 AnunciosLocVersaoWeb</h3>
+      <h3><a href="https://github.com/matias2k2/AnunciosLocVersaoWeb">📍 AnunciosLocVersaoWeb</a></h3>
       <p>Aplicação web (PWA) de <b>anúncios baseados em localização</b>, com entrega <b>centralizada</b> (servidor) e <b>descentralizada</b> (WebRTC peer-to-peer). Projeto de Aplicações Móveis, ISPTEC 2025-26.</p>
       <img src="https://img.shields.io/badge/-Java-ED8B00?logo=openjdk&logoColor=white&style=flat-square" />
       <img src="https://img.shields.io/badge/-Spring_Boot-6DB33F?logo=springboot&logoColor=white&style=flat-square" />
       <img src="https://img.shields.io/badge/-PWA-5A0FC8?logo=pwa&logoColor=white&style=flat-square" />
       <img src="https://img.shields.io/badge/-WebRTC-333333?logo=webrtc&logoColor=white&style=flat-square" />
+      <br/><br/>
+      <a href="https://github.com/matias2k2/AnunciosLocVersaoWeb"><img src="https://img.shields.io/github/stars/matias2k2/AnunciosLocVersaoWeb?style=flat-square&logo=github&color=1f6feb" /></a>
+      <a href="https://github.com/matias2k2/AnunciosLocVersaoWeb"><img src="https://img.shields.io/github/last-commit/matias2k2/AnunciosLocVersaoWeb?style=flat-square&color=a371f7" /></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🤖 24Bot</h3>
+      <h3><a href="https://github.com/matias2k2/24Bot">🤖 24Bot</a></h3>
       <p>Bot em <b>Python com Playwright</b> que automatiza tarefas e <b>controla o site de forma autónoma</b>: faz <b>login</b>, navega pelas páginas e executa <b>pesquisas completas</b>, sem intervenção manual.</p>
       <img src="https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square" />
       <img src="https://img.shields.io/badge/-Playwright-2EAD33?logo=playwright&logoColor=white&style=flat-square" />
       <img src="https://img.shields.io/badge/-Automação_Web-36BCF7?style=flat-square" />
+      <br/><br/>
+      <a href="https://github.com/matias2k2/24Bot"><img src="https://img.shields.io/github/stars/matias2k2/24Bot?style=flat-square&logo=github&color=1f6feb" /></a>
+      <a href="https://github.com/matias2k2/24Bot"><img src="https://img.shields.io/github/last-commit/matias2k2/24Bot?style=flat-square&color=a371f7" /></a>
     </td>
   </tr>
 </table>

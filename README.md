@@ -105,10 +105,6 @@ Image (svg)   9 mins          ▒░░░░░░░░░░░░░░░�
 
 ## Estatísticas do GitHub
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SEU_USER&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USER&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" />
-</div>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=SEU_USER&theme=github-dark-blue&hide_border=true&background=0d1117" />

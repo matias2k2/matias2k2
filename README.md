@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:a371f7&height=210&section=header&text=Matias%20Gonçalves&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Back-end%20%C2%B7%20Full-stack&descSize=18&descAlignY=60" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:a371f7&height=210&section=header&text=Matias%20Gon%C3%A7alves&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Back-end%20%C2%B7%20Full-stack%20%C2%B7%20Dados&descSize=18&descAlignY=60" width="100%" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=Back-end+com+Java+e+Spring+Boot;Aplica%C3%A7%C3%B5es+web+com+Angular+e+Python+Java;Machine+Learning+aplicado+%C3%A0+detec%C3%A7%C3%A3o+de+fraude;Finalista+de+Engenharia+Inform%C3%A1tica+%E2%80%94+ISPTEC" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=Back-end+com+Java+e+Spring+Boot;Aplica%C3%A7%C3%B5es+web+com+Angular;Python+e+an%C3%A1lise+de+dados;Machine+Learning+aplicado+%C3%A0+dete%C3%A7%C3%A3o+de+fraude;Finalista+de+Engenharia+Inform%C3%A1tica+%E2%80%94+ISPTEC" alt="Typing SVG" />
 </div>
 
 <br/>
@@ -15,9 +15,9 @@
 
 ---
 
-## Sobre mim
+## 👋 Sobre mim
 
-Estudante finalista de Engenharia Informática no ISPTEC, em Luanda. Construo aplicações web de ponta a ponta, com foco em APIs robustas, arquitetura limpa e experiências de utilizador bem pensadas. O meu trabalho de fim de curso explora Machine Learning na deteção de fraude em pagamentos digitais.
+Estudante finalista de Engenharia Informática no ISPTEC, em Luanda. Desenvolvedor Python com forte domínio em análise de dados, construo também aplicações web de ponta a ponta, com foco em APIs robustas, arquitetura limpa e experiências de utilizador bem pensadas. O meu trabalho de fim de curso explora Machine Learning na deteção de fraude em pagamentos digitais.
 
 ```yaml
 perfil:
@@ -26,7 +26,7 @@ perfil:
   foco_atual:
     - APIs REST com Java e Spring Boot
     - Interfaces com Angular
-    - Machine Learning e Mineração de Dados
+    - Python, análise de dados e Machine Learning
   areas_de_interesse:
     - Computação paralela e distribuída
     - Sistemas multimédia
@@ -36,24 +36,28 @@ perfil:
 
 ---
 
-## Stack técnica
+## 🧰 Stack técnica
 
 <table align="center">
   <tr>
     <td align="center"><b>Back-end</b></td>
-    <td><img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,php,python&theme=dark" /></td>
+    <td><img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,php&theme=dark" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Dados e automação</b></td>
+    <td><img src="https://skillicons.dev/icons?i=python,pandas,playwright&theme=dark" /></td>
   </tr>
   <tr>
     <td align="center"><b>Front-end</b></td>
     <td><img src="https://skillicons.dev/icons?i=angular,nextjs,ts,js,html,css&theme=dark" /></td>
   </tr>
   <tr>
-    <td align="center"><b>Dados e infraestrutura</b></td>
+    <td align="center"><b>Bases de dados e infraestrutura</b></td>
     <td><img src="https://skillicons.dev/icons?i=mysql,postgres,docker,linux&theme=dark" /></td>
   </tr>
   <tr>
     <td align="center"><b>Ferramentas</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,playwright&theme=dark" /></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman&theme=dark" /></td>
   </tr>
 </table>
 
@@ -72,22 +76,38 @@ perfil:
 
 <br/>
 
-### 📍 AnunciosLocVersaoWeb
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📍 AnunciosLocVersaoWeb</h3>
+      <p>Aplicação web (PWA) de <b>anúncios baseados em localização</b>, com entrega <b>centralizada</b> (servidor) e <b>descentralizada</b> (WebRTC peer-to-peer). Projeto de Aplicações Móveis, ISPTEC 2025-26.</p>
+      <img src="https://img.shields.io/badge/-Java-ED8B00?logo=openjdk&logoColor=white&style=flat-square" />
+      <img src="https://img.shields.io/badge/-Spring_Boot-6DB33F?logo=springboot&logoColor=white&style=flat-square" />
+      <img src="https://img.shields.io/badge/-PWA-5A0FC8?logo=pwa&logoColor=white&style=flat-square" />
+      <img src="https://img.shields.io/badge/-WebRTC-333333?logo=webrtc&logoColor=white&style=flat-square" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 24Bot</h3>
+      <p>Bot em <b>Python com Playwright</b> que automatiza tarefas e <b>controla o site de forma autónoma</b>: faz <b>login</b>, navega pelas páginas e executa <b>pesquisas completas</b>, sem intervenção manual.</p>
+      <img src="https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square" />
+      <img src="https://img.shields.io/badge/-Playwright-2EAD33?logo=playwright&logoColor=white&style=flat-square" />
+      <img src="https://img.shields.io/badge/-Automação_Web-36BCF7?style=flat-square" />
+    </td>
+  </tr>
+</table>
 
-Aplicação web (PWA) de **anúncios baseados em localização**, com entrega **centralizada** (servidor) e **descentralizada** (WebRTC peer-to-peer). Projeto de Aplicações Móveis, ISPTEC 2025-26.
+---
 
-![Java](https://img.shields.io/badge/-Java-ED8B00?logo=openjdk&logoColor=white&style=flat-square)
-![Spring Boot](https://img.shields.io/badge/-Spring_Boot-6DB33F?logo=springboot&logoColor=white&style=flat-square)
-![PWA](https://img.shields.io/badge/-PWA-5A0FC8?logo=pwa&logoColor=white&style=flat-square)
-![WebRTC](https://img.shields.io/badge/-WebRTC-333333?logo=webrtc&logoColor=white&style=flat-square)
+## 📊 Estatísticas do GitHub
 
-### 🤖 24Bot
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=matias2k2&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matias2k2&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" />
+</div>
 
-Bot em **Python com Playwright** que automatiza tarefas e **controla o site de forma autónoma**: faz **login**, navega pelas páginas e executa **pesquisas completas**, sem intervenção manual.
-
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square)
-![Playwright](https://img.shields.io/badge/-Playwright-2EAD33?logo=playwright&logoColor=white&style=flat-square)
-![Automação](https://img.shields.io/badge/-Automação_Web-36BCF7?style=flat-square)
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=matias2k2&theme=github-dark-blue&hide_border=true&background=0d1117" />
+</div>
 
 ---
 
@@ -111,7 +131,7 @@ Image (svg)   9 mins          ▒░░░░░░░░░░░░░░░�
 
 ---
 
-## Produtividade
+## 🎯 Produtividade
 
 <!-- TODO-IST:START -->
 🏆  8,004 Karma Points           
@@ -124,12 +144,9 @@ Image (svg)   9 mins          ▒░░░░░░░░░░░░░░░�
 
 ---
 
-## Estatísticas do GitHub
+## 📬 Contacto
 
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=SEU_USER&theme=github-dark-blue&hide_border=true&background=0d1117" />
-</div>
+Aberto a estágios, projetos e colaborações. Fala comigo pelo [LinkedIn](https://www.linkedin.com/in/matias-goncalves-adelina-51290b216/) ou por [email](mailto:tinario9954@gmail.com).
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:a371f7&height=100&section=footer" width="100%" />

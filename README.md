@@ -1,31 +1,4 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:36BCF7,100:a371f7&height=220&section=header&text=Matias%20Gonçalves&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=Back-end%20%E2%80%A2%20Front-end%20%E2%80%A2%20Caffeine&descAlignY=62" width="100%" />
-</div>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Olá%2C+bem-vindo+ao+meu+perfil!+👋;Transformo+café+em+código+☕;Spring+Boot+%2B+Angular+%2B+Node.js+🚀;Finalista+de+Eng.+Informática+no+ISPTEC+🎓" alt="Typing SVG" />
-</div>
-
-<br/>
-
-<div align="center">
-
-```txt
- ┌──────────────────────────────────────┐
- │ ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ │
- │  🟢 🟠  [██████████░░░░░░░░]  CPU    │
- │ ──────────────────────────────────── │
- │  🟢 🔵  [██████░░░░░░░░░░░░]  RAM    │
- │ ──────────────────────────────────── │
- │  🔴 🟢  [████████████████░░]  COFFEE │
- │ ──────────────────────────────────── │
- │  $ server status: online ✔          │
- └──────────────────────────────────────┘
-```
-
-<img src="https://skillicons.dev/icons?i=linux,docker,nginx,postgres,mysql,redis,git&perline=7" />
-
-</div>
 
 ---
 
